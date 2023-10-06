@@ -13,10 +13,10 @@ Po krátkej diskusií sme si roly rozdelili nasledovne:
 
 ## Riešenie 1. cvičenia (Git and Github)
 Spoločne sme si podľa zadania vypracovali dané cvičenie.
-\
 
 
-**Prítomní členovia tímu:** Veronika Bendíková, Matej Budoš, Adriana Janáčková, Matej Zelenák \	
+
+**Prítomní členovia tímu:** Veronika Bendíková, Matej Budoš, Adriana Janáčková, Matej Zelenák \n
 **Zápisnicu zapísala:** Veronika Bendíková
 
 
