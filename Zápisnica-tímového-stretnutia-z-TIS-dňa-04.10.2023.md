@@ -15,7 +15,8 @@ Po krátkej diskusií sme si roly rozdelili nasledovne:
 Spoločne sme si podľa zadania vypracovali dané cvičenie.
 
 
-### Prítomní členovia tímu: Veronika Bendíková, Matej Budoš, Adriana Janáčková, Matej Zelenák	
-### Zápisnicu zapísala: Veronika Bendíková
+
+**Prítomní členovia tímu:** Veronika Bendíková, Matej Budoš, Adriana Janáčková, Matej Zelenák	
+**Zápisnicu zapísala:** Veronika Bendíková
 
 
