@@ -4,6 +4,7 @@
 
 
 ## Rozdelenie rolí v tíme
+
 Po krátkej diskusií sme si roly rozdelili nasledovne:
 -	dokumentácia – Matej Budoš
 -	implementácia – Matej Zelenák
