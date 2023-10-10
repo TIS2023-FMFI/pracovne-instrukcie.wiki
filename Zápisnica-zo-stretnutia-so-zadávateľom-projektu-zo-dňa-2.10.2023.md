@@ -22,5 +22,5 @@ V najbližších dňoch ale navrhnú termíny kedy by oni vedeli prísť do Brat
 -	ujasniť spôsob ako by sme využívali tie čipové karty na prihlásenie zamestnanca – hardvér
 -	ujasniť si či potrebujeme aj nejaký softvér 
 
-Prítomní členovia tímu: Veronika Bendíková, Matej Budoš, Adriana Janáčková, Matej Zelenák	
-Zápisnicu zapísala: Veronika Bendíková
+** Prítomní členovia tímu: ** Veronika Bendíková, Matej Budoš, Adriana Janáčková, Matej Zelenák <br>
+** Zápisnicu zapísala: ** Veronika Bendíková
