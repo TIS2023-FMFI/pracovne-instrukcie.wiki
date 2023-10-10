@@ -1,8 +1,8 @@
-Program stretnutia:
+## Program stretnutia:
 1.	Prezentovanie základných informácií
 2.	Dohadovanie spôsobu stretnutia
 
-Prezentovanie základných informácií
+## Prezentovanie základných informácií
 Cieľom tohto stretnutia bolo dozvedieť sa niečo viac ako bolo napísané v dokumente, ktorý obsahoval krátky popis všetkých projektov. 
 Dozvedeli sme sa ako si náš zadávateľ predstavuje konkrétnu činnosť softvéru, že každá inštrukcia má svoj list (v elektronickej podobe vo formátoch word, pdf, excel). 
 Cieľom je aplikácia, ktorá funguje ako „Google prehliadač“ – zadáme nejaký proces (náhodné slovo) a nasleduje nájdenie všetkých pracovných listov kde sa daný proces nachádza. 
@@ -14,11 +14,11 @@ Ujasnili sme si, že
 -	každá inštrukcia bude mať konkrétny názov, stručný opis, pracovný list, termín ukončenia ale je potrebné aby bola možnosť danú inštrukciu upraviť (tieto procesy sa formujú časom). 
 -	sú potrebné hlášky typu „Tieto inštrukcie sú pred termínom, prosím skontrolujte si či je inštrukcia aktuálna alebo je potrebná validácia.“
 
-Dohadovanie spôsobu stretnutia
+## Dohadovanie spôsobu stretnutia
 Zadávatelia sú otvorení aj osobnému stretnutiu priamo v Nitre. 
 V najbližších dňoch ale navrhnú termíny kedy by oni vedeli prísť do Bratislavy a takto by sme zrealizovali ďalšie stretnutie. 
 
-Plány do budúcna
+## Plány do budúcna
 -	ujasniť spôsob ako by sme využívali tie čipové karty na prihlásenie zamestnanca – hardvér
 -	ujasniť si či potrebujeme aj nejaký softvér 
 
