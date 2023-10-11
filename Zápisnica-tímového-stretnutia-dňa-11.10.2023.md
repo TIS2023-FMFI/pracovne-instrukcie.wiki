@@ -10,12 +10,14 @@ Vytvorili sme si predlohu, do ktorej budeme postupne dopĺňať jednotlivé čas
 Napísali sme si prvú kapitolu kde sme napísali úvodné slová o našom projekte a zároveň tak aj čitateľovi poskytneme základné informácie.
 
 ## Diskusia o špecifikácií požiadaviek.
+Viedli sme diskusiu o základných kvalitných požiadavkách, jednotlivých používateľoch a o celkovej funkčnosti daného systému. Začali sme sa aj zamýšľať nad spôsobom implementácie. Isté požiadavky sme si aj zapísali ale bude ešte potrebná komunikácia so zadávateľom pre upresnenie.
 
 
 
 
 
-**Prítomní členovia tímu:** Veronika Bendíková, Matej Budoš, Adriana Janáčková, Matej Zelenák <br>
+
+**Prítomní členovia tímu:** Veronika Bendíková, Matej Budoš, Matej Zelenák <br>
 **Zápisnicu zapísala:** Veronika Bendíková
 
 
