@@ -17,7 +17,6 @@ Viedli sme diskusiu o požiadavkách a diktovali sme ich Matejovi Zelenákovi, k
 - napísať zápisnicu z pondelkového stretnutia skupinky - Adriana Janáčková
 - napísať zápisnicu z utorkového stretnutia so zadávateľom - Veronika Bendiková
 - dopísať časť 2.2 do katalógu požiadaviek - Matej Budoš
-- dopísať časť 2.4 do katalógu požiadaviek - všetci
 
 
 
