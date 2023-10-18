@@ -2,8 +2,12 @@
 **Zápisnicu zapísala:** Veronika Bendíková
 
 ## Program stretnutia:
-1. Diskusia o technológií, ktorú použijeme.
-2. Písanie konkrétnych požiadaviek do 3 kapitoly katalógu požiadaviek.
+1. Zhrnutie čo sa podarilo a čo nie.
+2. Diskusia o technológií, ktorú použijeme.
+3. Písanie konkrétnych požiadaviek do 3 kapitoly katalógu požiadaviek.
+
+### Zhrnutie čo sa podarilo a čo nie.
+Prediskutovali sme si, čo sme za posledné dni stihli, či sme mali dobrú organizáciu.
 
 ### Diskusia o technológií, ktorú použijeme.
 Viedli sme diskusiu o tom akú technológiu použijeme pri vývoji (Kotlin/Java, Javascript, niečo iné)
