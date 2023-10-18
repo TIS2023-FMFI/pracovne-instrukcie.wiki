@@ -1,4 +1,4 @@
-**Prítomní členovia tímu:** Veronika Bendíková, Matej Budoš, Matej Zelenák, Adriana Janáčková <br>
+**Prítomní členovia tímu:** Veronika Bendíková, Matej Budoš, Adriana Janáčková, Matej Zelenák <br>
 **Zápisnicu zapísala:** Veronika Bendíková
 
 ## Program stretnutia:
@@ -17,6 +17,7 @@ Viedli sme diskusiu o požiadavkách a diktovali sme ich Matejovi Zelenákovi, k
 - napísať zápisnicu z pondelkového stretnutia skupinky - Adriana Janáčková
 - napísať zápisnicu z utorkového stretnutia so zadávateľom - Matej Zelenák  
 - dopísať časť 2.2 do katalógu požiadaviek - Matej Budoš
+- začať uvažovať a pracovať nad návrhom
 
 
 
