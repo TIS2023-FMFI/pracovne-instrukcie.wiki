@@ -1,1 +1,1 @@
-Welcome to the pracovne-instrukcie wiki!
+Tu sa nachadzajú všetky záznamy o stretnutiach, či už tímových alebo so zadávateľom
