@@ -21,7 +21,7 @@ Viedli sme diskusiu o požiadavkách a diktovali sme ich Matejovi Zelenákovi, k
 - napísať zápisnicu z pondelkového stretnutia skupinky - Adriana Janáčková
 - napísať zápisnicu z utorkového stretnutia so zadávateľom - Matej Zelenák  
 - dopísať časť 2.2 do katalógu požiadaviek - Matej Budoš
-- začať uvažovať a pracovať nad návrhom
+- začať uvažovať a pracovať nad návrhom - všetci
 
 
 
