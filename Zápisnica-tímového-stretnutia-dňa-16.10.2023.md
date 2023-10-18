@@ -11,7 +11,7 @@ Riešili sme, kde sa stretneme, ako sa skontaktujeme so zadávateľom, kto kedy 
 ### Príprava otázok na zadávateľa
 Prešli sme si otázky, ktoré chceme položiť zadávateľovi, pridali sme ďalšie, ktoré nám napadli. Výstupom je zoznam otázok na zajtrajšie stretnutie.
 ## Plány do budúcna
-zabezpečiť miesto na stretnutie so zadávateľom - Adriana Janáčková
-poslať zadávateľovi kontakt na Mateja Budoša - Veronika Bendíková
-doviesť zadávateľa do Unispace - Matej Budoš
-stretnúť sa so zadávateľom - všetci
+- zabezpečiť miesto na stretnutie so zadávateľom - Adriana Janáčková
+- poslať zadávateľovi kontakt na Mateja Budoša - Veronika Bendíková
+- doviesť zadávateľa do Unispace - Matej Budoš
+- stretnúť sa so zadávateľom - všetci
