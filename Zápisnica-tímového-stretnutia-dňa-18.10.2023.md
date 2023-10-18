@@ -13,9 +13,9 @@ Viedli sme diskusiu o požiadavkách a diktovali sme ich Matejovi Zelenákovi, k
 
 
 ## Plány do budúcna:
-- opraviť vytknuté požiadavky v katalógu - Matej Zelenák
+- opraviť vytknuté požiadavky v katalógu - Veronika Bendiková
 - napísať zápisnicu z pondelkového stretnutia skupinky - Adriana Janáčková
-- napísať zápisnicu z utorkového stretnutia so zadávateľom - Veronika Bendiková
+- napísať zápisnicu z utorkového stretnutia so zadávateľom - Matej Zelenák  
 - dopísať časť 2.2 do katalógu požiadaviek - Matej Budoš
 
 
