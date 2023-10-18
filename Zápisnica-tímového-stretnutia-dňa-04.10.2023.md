@@ -1,3 +1,6 @@
+**Prítomní členovia tímu:** Veronika Bendíková, Matej Budoš, Adriana Janáčková, Matej Zelenák <br>
+**Zápisnicu zapísala:** Veronika Bendíková
+
 ## Program stretnutia:
 1.	Rozdelenie rolí v tíme
 2.	Riešenie 1. cvičenia (Git and Github)
@@ -13,10 +16,3 @@ Po krátkej diskusií sme si roly rozdelili nasledovne:
 
 ### Riešenie 1. cvičenia (Git and Github)
 Spoločne sme si podľa zadania vypracovali dané cvičenie.
-
-
-
-**Prítomní členovia tímu:** Veronika Bendíková, Matej Budoš, Adriana Janáčková, Matej Zelenák <br>
-**Zápisnicu zapísala:** Veronika Bendíková
-
-
