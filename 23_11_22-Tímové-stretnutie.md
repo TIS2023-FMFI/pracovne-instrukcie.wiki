@@ -14,9 +14,11 @@ Spolu sme pracovali na jednotlivých častiach v návrhu (diskutovali a písali)
 
 
 ## Plány do budúcna:
-- stavový diagram: Janáčková
-- dorobiť GUI návrh: Budoš
-- pripraviť plán implementácie: Zelenák
-- pripraviť používateľské scéeare: Bendíková
+- #20: Janáčková
+- #14: Budoš
+- #13, #16, #22: Zelenák
+- #12, #21, #23: Bendíková
+
+
 
 
