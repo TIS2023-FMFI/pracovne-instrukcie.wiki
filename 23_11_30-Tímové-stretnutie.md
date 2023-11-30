@@ -19,9 +19,6 @@ Rozdelili sme si úlohy, ukázali si čo máme a čo treba robiť s krátkym pop
 ## Plány do budúcna:
 - #18, #23, #29: Janáčková
 - #25: Budoš
-- #26: Zelenák
+- #26, #28, #32: Zelenák
 - #27, #23: Bendíková
-
-
-
 
