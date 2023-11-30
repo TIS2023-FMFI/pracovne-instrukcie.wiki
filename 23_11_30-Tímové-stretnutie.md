@@ -17,7 +17,7 @@ Je potrebné stretnutie z dôvodu nakopenej agendy, ktorú je potrebné vyrieši
 Rozdelili sme si úlohy, ukázali si čo máme a čo treba robiť s krátkym popisom (úlohy, postup). 
 
 ## Plány do budúcna:
-- #18, #23: Janáčková
+- #18, #23, #29: Janáčková
 - #25: Budoš
 - #26: Zelenák
 - #27, #23: Bendíková
