@@ -3,18 +3,18 @@
 
 ## Program stretnutia:
 1. Zhrnutie čo sa podarilo a čo nie za čas od posledného stretnutia
-2. Príprava na stretnutie so zadávateľom
-3. Rozbeh potrebných knižníc
+2. Nájdenie termínu na stretnutie so zadávateľom
+3. Implementácia
 
 
 ### Zhrnutie čo sa podarilo a čo nie za čas od posledného stretnutia
 Všetko, čo bolo naplánované sa podarilo uskutočniť v nejakej miere.
 
-### Príprava na stretnutie so zadávateľom 
-Príprava na stretnutie so zadávateľom - spísanie otázok. 
+### Nájdenie termínu na stretnutie so zadávateľom 
+Je potrebné stretnutie z dôvodu nakopenej agendy, ktorú je potrebné vyriešiť (kontrola návrhu UI, otázky potrebné pre implementáciu).
 
-### Rozbeh potrebných knižníc
-Spoločne sme si nainštalovali potrebné knižnice. 
+### Implementácia
+Rozdelili sme si úlohy, ukázali si čo máme a čo treba robiť s krátkym popisom (úlohy, postup). 
 
 ## Plány do budúcna:
 - #18, #23, #29: Janáčková
