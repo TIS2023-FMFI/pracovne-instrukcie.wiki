@@ -21,4 +21,3 @@ Spoločne sme si nainštalovali potrebné knižnice.
 - #25: Budoš
 - #26, #28, #32: Zelenák
 - #23, #27: Bendíková
-
